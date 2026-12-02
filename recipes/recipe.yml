@@ -26,8 +26,6 @@ modules:
       cleanup: true
       files:
         - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
-      keys:
-        - https://repos.fyralabs.com/terra$releasever/key.asc
     #repos:
     #  copr:
     #    - atim/starship
