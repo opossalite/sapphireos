@@ -22,6 +22,12 @@ modules:
       - 00-image-info.sh
 
   - type: dnf
+    repos:
+      cleanup: true
+      files:
+        - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
+      keys:
+        - https://repos.fyralabs.com/terra$releasever/key.asc
     #repos:
     #  copr:
     #    - atim/starship
@@ -30,19 +36,20 @@ modules:
         - distrobox
         - fastfetch
         - gnome-keyring-pam
+        - google-noto-fonts-all
         - gparted
+        - jetbrains-mono-fonts-all
         - kitty
         - neovim
         - niri
         - noctalia
         - tailscale
+        - umbriel-nightly
         - wl-clipboard
         - xdg-desktop-portal-gnome
         - xdg-desktop-portal-gtk
         - xwayland-satellite
         - zsh
-        - google-noto-fonts-all
-        - jetbrains-mono-fonts-all
         
     remove:
       packages:
