@@ -3,7 +3,7 @@
 # image will be published to ghcr.io/<user>/<name>
 name: sapphireos
 # description will be included in the image's metadata
-description: Silverblue-based image focused around Niri and Noctalia.
+description: Silverblue-based image focused around the Noctalia ecosystem.
 
 # the base image to build on top of (FROM) and the version tag to use
 base-image: ghcr.io/blue-build/base-images/fedora-silverblue
