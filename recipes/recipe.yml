@@ -38,6 +38,7 @@ modules:
         - gparted
         - jetbrains-mono-fonts-all
         - kitty
+        - luciole-nightly
         - neovim
         - niri
         - noctalia
