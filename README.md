@@ -2,7 +2,7 @@
 
 <img src="https://github.com/opossalite/sapphireos/blob/main/assets/sapphireos_logo.svg" alt="SapphireOS logo" width="400">
 
-Simple Atomic Fedora build based on Fedora Silverblue, focused on Niri and Noctalia.
+Simple Atomic Fedora build based on Fedora Silverblue and the Noctalia ecosystem.
 
 > See the [BlueBuild docs](https://blue-build.org/how-to/setup/) for quick setup instructions for setting up your own repository based on this template.
 
