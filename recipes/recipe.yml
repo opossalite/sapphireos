@@ -79,6 +79,7 @@ modules:
           - org.gimp.GIMP
           - org.gnome.Loupe
           - org.inkscape.Inkscape
+          - org.kde.krita
           - org.libreoffice.LibreOffice
           - org.mozilla.firefox
           - org.nicotine_plus.Nicotine
