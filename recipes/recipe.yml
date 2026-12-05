@@ -80,6 +80,7 @@ modules:
           - com.ranfdev.DistroShelf
           - com.spotify.Client
           - com.usebottles.bottles
+          - com.valvesoftware.Steam
           - io.github.flattool.Warehouse
           - io.gitlab.adhami3310.Impression
           - md.obsidian.Obsidian
