@@ -1,0 +1,6 @@
+[Unit]
+Description=Upgrade all distrobox containers
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/distrobox-upgrade --all
