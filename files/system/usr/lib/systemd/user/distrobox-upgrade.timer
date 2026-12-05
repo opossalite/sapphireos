@@ -1,0 +1,10 @@
+[Unit]
+Description=Upgrade distrobox containers after boot and weekly
+
+[Timer]
+OnBootSec=10min
+OnCalendar=weekly
+Persistent=true
+
+[Install]
+WantedBy=timers.target
