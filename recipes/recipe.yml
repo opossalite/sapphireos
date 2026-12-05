@@ -72,6 +72,9 @@ modules:
         - flatpak-update-boot.service
       disabled:
         - gdm
+    user:
+      enabled:
+        - distrobox-upgrade.timer
 
   - type: default-flatpaks
     configurations:
