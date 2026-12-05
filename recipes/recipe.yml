@@ -60,6 +60,11 @@ modules:
 
   - type: systemd
     system:
+      unmasked:
+        - rpm-ostreed-automatic.timer
+
+  - type: systemd
+    system:
       enabled:
         - tailscaled
         - greetd
