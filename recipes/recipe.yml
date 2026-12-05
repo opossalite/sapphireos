@@ -63,6 +63,8 @@ modules:
       enabled:
         - tailscaled
         - greetd
+        - rpm-ostreed-automatic.timer
+        - flatpak-update-boot.service
       disabled:
         - gdm
 
