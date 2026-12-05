@@ -1,0 +1,6 @@
+[Unit]
+Description=Notify that distrobox upgrade failed
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/notify-send "Distrobox upgrade failed" "Check: journalctl --user -u distrobox-upgrade"
