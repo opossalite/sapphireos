@@ -1,5 +1,6 @@
 [Unit]
 Description=Upgrade all distrobox containers
+OnFailure=distrobox-upgrade-failed.service
 
 [Service]
 Type=oneshot
