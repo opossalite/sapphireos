@@ -76,12 +76,16 @@ modules:
           - com.github.tchx84.Flatseal
           - com.github.wwmm.easyeffects
           - com.nextcloud.desktopclient.nextcloud
+          - com.obsproject.Studio
           - com.ranfdev.DistroShelf
           - com.spotify.Client
+          - com.usebottles.bottles
           - io.github.flattool.Warehouse
+          - io.gitlab.adhami3310.Impression
           - md.obsidian.Obsidian
           - org.audacityteam.Audacity
           - org.gimp.GIMP
+          - org.gnome.baobab
           - org.gnome.Loupe
           - org.inkscape.Inkscape
           - org.kde.krita
