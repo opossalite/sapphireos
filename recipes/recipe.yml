@@ -62,6 +62,9 @@ modules:
     system:
       enabled:
         - tailscaled
+        - greetd
+      disabled:
+        - gdm
 
   - type: default-flatpaks
     configurations:
