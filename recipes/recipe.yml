@@ -38,13 +38,13 @@ modules:
         - gparted
         - jetbrains-mono-fonts-all
         - kitty
-        - luciole-nightly
+        - luciole-nightly #terra
         - neovim
         - niri
         - noctalia
-        - noctalia-greeter
+        - noctalia-greeter #terra
         - tailscale
-        - umbriel-nightly
+        - umbriel-nightly #terra
         - wl-clipboard
         - xdg-desktop-portal-gnome
         - xdg-desktop-portal-gtk
