@@ -99,8 +99,8 @@ modules:
           - org.gnome.baobab
           - org.gnome.Loupe
           - org.inkscape.Inkscape
-          - org.kde.krita
           - org.kde.kid3
+          - org.kde.krita
           - org.libreoffice.LibreOffice
           - org.mozilla.firefox
           - org.nicotine_plus.Nicotine
