@@ -49,6 +49,7 @@ modules:
         - xdg-desktop-portal-gnome
         - xdg-desktop-portal-gtk
         - xwayland-satellite
+        - zoxide #in a distrobox it eats input
         - zsh
         
     remove:
