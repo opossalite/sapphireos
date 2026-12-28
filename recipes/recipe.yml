@@ -100,6 +100,7 @@ modules:
           - org.gimp.GIMP
           - org.gnome.baobab
           - org.gnome.Loupe
+          - org.godotengine.Godot
           - org.inkscape.Inkscape
           - org.kde.kid3
           - org.kde.krita
